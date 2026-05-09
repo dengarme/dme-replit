@@ -1,0 +1,189 @@
+import React, { useEffect, useRef } from "react";
+import { Button } from "@/components/ui/button";
+
+const FadeIn: React.FC<{ children: React.ReactNode; delay?: number }> = ({ children, delay = 0 }) => {
+  const domRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setTimeout(() => {
+              if (domRef.current) domRef.current.classList.add("visible");
+            }, delay);
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: "0px 0px -50px 0px" }
+    );
+    if (domRef.current) observer.observe(domRef.current);
+    return () => observer.disconnect();
+  }, [delay]);
+
+  return (
+    <div ref={domRef} className="fade-up">
+      {children}
+    </div>
+  );
+};
+
+export default function Home() {
+  const handleSayHi = () => {
+    // In a real app, this would open a chat widget or redirect to a messaging platform
+    window.location.href = "mailto:hi@dengar.me";
+  };
+
+  return (
+    <div className="min-h-[100dvh] w-full flex flex-col items-center bg-background text-foreground overflow-x-hidden lowercase">
+      
+      {/* Noise overlay for texture */}
+      <div className="pointer-events-none fixed inset-0 z-50 opacity-[0.015] mix-blend-overlay" style={{ backgroundImage: "url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.65%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22/%3E%3C/svg%3E')" }}></div>
+
+      {/* SECTION 1 — HERO */}
+      <section className="w-full max-w-4xl min-h-[90dvh] flex flex-col justify-center px-6 md:px-12 py-24 md:py-32 relative">
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[50vh] bg-gradient-to-b from-primary/10 to-transparent blur-3xl -z-10 rounded-full" />
+        <FadeIn>
+          <div className="space-y-8 md:space-y-12">
+            <div className="space-y-4">
+              <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif text-foreground/90 leading-[1.1]" data-testid="text-hero-headline">
+                a safe space to<br className="hidden md:block" /> luah apa saja
+              </h1>
+              <p className="text-xl md:text-2xl text-foreground/60 font-light" data-testid="text-hero-subtext">
+                no name. no identity. no judgment.
+              </p>
+            </div>
+            
+            <div className="space-y-6 pt-4">
+              <Button 
+                onClick={handleSayHi}
+                size="lg" 
+                className="rounded-full px-10 py-7 text-lg bg-primary hover:bg-primary/90 text-primary-foreground transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5"
+                data-testid="button-say-hi-hero"
+              >
+                say hi
+              </Button>
+              <p className="text-sm md:text-base text-foreground/50 tracking-wide" data-testid="text-hero-supporting">
+                just a conversation, nothing more 🤍
+              </p>
+            </div>
+          </div>
+        </FadeIn>
+      </section>
+
+      {/* SECTION 2 — EMOTIONAL MIRROR */}
+      <section className="w-full max-w-2xl px-6 md:px-12 py-24 md:py-32">
+        <FadeIn>
+          <h2 className="text-3xl md:text-4xl font-serif mb-8 text-primary" data-testid="text-mirror-title">maybe it's been heavy</h2>
+          <div className="space-y-2 text-lg md:text-xl text-foreground/70 leading-relaxed font-light" data-testid="text-mirror-body">
+            <p>you keep things inside</p>
+            <p>because you don't want to burden anyone</p>
+            <p>because you don't know who to talk to</p>
+            <p>and somehow…</p>
+            <p className="pt-4 text-foreground/90 font-normal">you end up carrying it alone</p>
+          </div>
+        </FadeIn>
+      </section>
+
+      {/* SECTION 3 — PERMISSION */}
+      <section className="w-full max-w-2xl px-6 md:px-12 py-24 md:py-32">
+        <FadeIn>
+          <div className="pl-6 md:pl-12 border-l border-primary/30">
+            <h2 className="text-2xl md:text-3xl font-serif mb-8 text-foreground/80" data-testid="text-permission-title">you don't have to fix anything here</h2>
+            <div className="space-y-2 text-lg md:text-xl text-foreground/70 font-light" data-testid="text-permission-body">
+              <p>this is not therapy</p>
+              <p>this is not advice</p>
+              <p>you can just talk</p>
+              <p>slowly</p>
+              <p>at your own pace</p>
+            </div>
+          </div>
+        </FadeIn>
+      </section>
+
+      {/* SECTION 4 — ANONYMITY (Core USP) */}
+      <section className="w-full max-w-4xl px-6 md:px-12 py-32 md:py-40 relative">
+        <div className="absolute inset-0 bg-primary/5 -skew-y-3 -z-10" />
+        <FadeIn>
+          <div className="grid md:grid-cols-2 gap-12 md:gap-24 items-center">
+            <div>
+              <h2 className="text-3xl md:text-4xl font-serif mb-6" data-testid="text-anonymity-title">your privacy comes first</h2>
+              <p className="text-lg text-foreground/60 italic" data-testid="text-anonymity-closing">
+                just you and a quiet conversation
+              </p>
+            </div>
+            <ul className="space-y-6 text-lg md:text-xl text-foreground/80 font-light" data-testid="list-anonymity-bullets">
+              <li className="flex items-center gap-4"><span className="w-1.5 h-1.5 rounded-full bg-primary" /> no real name</li>
+              <li className="flex items-center gap-4"><span className="w-1.5 h-1.5 rounded-full bg-primary" /> no personal details</li>
+              <li className="flex items-center gap-4"><span className="w-1.5 h-1.5 rounded-full bg-primary" /> no identity on either side</li>
+              <li className="flex items-center gap-4"><span className="w-1.5 h-1.5 rounded-full bg-primary" /> no recording</li>
+            </ul>
+          </div>
+        </FadeIn>
+      </section>
+
+      {/* SECTION 5 — HOW IT WORKS */}
+      <section className="w-full max-w-3xl px-6 md:px-12 py-24 md:py-32">
+        <FadeIn>
+          <h2 className="text-3xl md:text-4xl font-serif mb-16 text-center" data-testid="text-how-it-works-title">how it usually goes</h2>
+          <div className="grid sm:grid-cols-3 gap-12 text-center">
+            <div className="space-y-4">
+              <div className="w-8 h-8 rounded-full bg-primary/20 text-primary flex items-center justify-center mx-auto text-sm">1</div>
+              <p className="text-foreground/70" data-testid="text-step-1">reach out — say as little or as much as you want</p>
+            </div>
+            <div className="space-y-4">
+              <div className="w-8 h-8 rounded-full bg-primary/20 text-primary flex items-center justify-center mx-auto text-sm">2</div>
+              <p className="text-foreground/70" data-testid="text-step-2">choose a time — chat or voice</p>
+            </div>
+            <div className="space-y-4">
+              <div className="w-8 h-8 rounded-full bg-primary/20 text-primary flex items-center justify-center mx-auto text-sm">3</div>
+              <p className="text-foreground/70" data-testid="text-step-3">talk — that's it</p>
+            </div>
+          </div>
+        </FadeIn>
+      </section>
+
+      {/* SECTION 6 — REASSURANCE */}
+      <section className="w-full max-w-2xl px-6 md:px-12 py-24 md:py-32 text-center">
+        <FadeIn>
+          <h2 className="text-3xl md:text-4xl font-serif mb-8 text-primary" data-testid="text-reassurance-title">most people just need to be heard</h2>
+          <div className="space-y-3 text-lg md:text-xl text-foreground/70 font-light" data-testid="text-reassurance-body">
+            <p>you're not weak for feeling this way</p>
+            <p>you're not too much</p>
+            <p>sometimes the relief</p>
+            <p>comes from finally saying it out loud</p>
+          </div>
+        </FadeIn>
+      </section>
+
+      {/* SECTION 7 — SOFT CTA */}
+      <section className="w-full max-w-4xl px-6 md:px-12 py-32 md:py-40 text-center flex flex-col items-center">
+        <FadeIn>
+          <p className="text-2xl md:text-3xl font-serif text-foreground/80 mb-10" data-testid="text-cta-statement">
+            if today feels like one of those days
+          </p>
+          <Button 
+            onClick={handleSayHi}
+            size="lg" 
+            className="rounded-full px-10 py-7 text-lg bg-primary hover:bg-primary/90 text-primary-foreground transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5"
+            data-testid="button-say-hi-footer"
+          >
+            say hi 🤍
+          </Button>
+        </FadeIn>
+      </section>
+
+      {/* SECTION 8 — DISCLAIMER */}
+      <footer className="w-full px-6 py-12 mt-auto border-t border-border/40">
+        <div className="max-w-4xl mx-auto text-center">
+          <p className="text-xs md:text-sm text-foreground/40 leading-relaxed" data-testid="text-disclaimer">
+            Dengar.me provides peer support only. This is not professional therapy or medical advice. <br className="hidden md:block"/>
+            If you are in crisis, please reach out to: Befrienders Malaysia: 03‑7627 2929
+          </p>
+        </div>
+      </footer>
+
+    </div>
+  );
+}

@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Dengar.me"
+version = "1.0.0"
+id = "artifacts/dengar-me"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24602
+
+[services.development]
+run = "pnpm --filter @workspace/dengar-me run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/dengar-me", "run", "build" ]
+publicDir = "artifacts/dengar-me/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24602"
+BASE_PATH = "/"

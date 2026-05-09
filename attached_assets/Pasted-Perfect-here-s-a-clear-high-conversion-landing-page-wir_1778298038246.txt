@@ -1,0 +1,268 @@
+Perfect — here’s a **clear, high‑conversion landing page wireframe for Dengar.me**, designed to match your **emotional, anonymous, non‑salesy brand**.
+
+This is a **structure + intent wireframe** (what goes where and why), not visual design yet. You can hand this straight to:
+
+*   Carrd
+*   Webflow
+*   Any designer / no‑code builder
+
+***
+
+# 🧠 DENGAR.ME — LANDING PAGE WIREFRAME
+
+> Goal:  
+> Make visitors feel **safe, understood, and unpressured** → then choose to start.
+
+***
+
+## 🟦 SECTION 1: HERO (First screen — most important)
+
+**Position:** Top of page  
+**Layout:** Centered, lots of whitespace
+
+    --------------------------------------------------
+    [ Headline ]
+
+    A safe space to luah apa saja
+
+    [ Subtext ]
+
+    no name. no identity. no judgment.
+
+    [ Supporting line ]
+
+    just a conversation, nothing more 🤍
+
+    [ Primary CTA Button ]
+
+    Say hi
+    --------------------------------------------------
+
+### Purpose:
+
+*   Immediately communicates **what this is**
+*   Removes fear **before** asking for action
+*   CTA is soft, human, optional
+
+***
+
+## 🟦 SECTION 2: EMOTIONAL MIRROR (Relatability)
+
+**Layout:** Left-aligned text, calm spacing
+
+    --------------------------------------------------
+    [ Short title ]
+
+    maybe it’s been heavy
+
+    [ Body copy ]
+
+    you keep things inside  
+    because you don’t want to burden anyone  
+    because you don’t know who to talk to  
+
+    and somehow…  
+    you end up carrying it alone
+    --------------------------------------------------
+
+### Purpose:
+
+*   Visitor feels “this is about me”
+*   No mention of service yet
+*   Builds emotional recognition
+
+***
+
+## 🟦 SECTION 3: PERMISSION (Release the pressure)
+
+**Layout:** Soft block or alternate background
+
+    --------------------------------------------------
+    [ Short title ]
+
+    you don’t have to fix anything here
+
+    [ Body copy ]
+
+    this is not therapy  
+    this is not advice  
+
+    you can just talk  
+    slowly  
+    at your own pace
+    --------------------------------------------------
+
+### Purpose:
+
+*   Lowers expectation anxiety
+*   Clarifies **what you are NOT** (important for trust)
+*   Reinforces “no pressure”
+
+***
+
+## 🟦 SECTION 4: CORE USP — ANONYMITY (Trust anchor)
+
+**Layout:** Simple bullet-style, very clean
+
+    --------------------------------------------------
+    [ Title ]
+
+    your privacy comes first
+
+    [ Bullet points ]
+
+    • no real name  
+    • no personal details  
+    • no identity on either side  
+    • no recording  
+
+    [ Closing line ]
+
+    just you and a quiet conversation
+    --------------------------------------------------
+
+### Purpose:
+
+*   This is where **hesitant users decide**
+*   Makes your USP undeniable and simple
+*   Avoids legal / technical language
+
+***
+
+## 🟦 SECTION 5: HOW IT WORKS (Gentle clarity)
+
+**Layout:** 3-step horizontal or vertical
+
+    --------------------------------------------------
+    [ Title ]
+
+    how it usually goes
+
+    [ Step 1 ]
+    reach out  
+    say as little or as much as you want
+
+    [ Step 2 ]
+    choose a time  
+    chat or voice
+
+    [ Step 3 ]
+    talk  
+    that’s it
+    --------------------------------------------------
+
+### Purpose:
+
+*   Removes confusion
+*   Prevents “what will happen?” fear
+*   Still avoids sales tone
+
+***
+
+## 🟦 SECTION 6: REASSURANCE (Emotional safety)
+
+**Layout:** Centered, soft language
+
+    --------------------------------------------------
+    [ Title ]
+
+    most people just need to be heard
+
+    [ Body copy ]
+
+    you’re not weak for feeling this way  
+    you’re not too much  
+
+    sometimes the relief  
+    comes from finally saying it out loud
+    --------------------------------------------------
+
+### Purpose:
+
+*   Validates emotions
+*   Deepens emotional trust
+*   Prepares for CTA
+
+***
+
+## 🟦 SECTION 7: SOFT CTA (Conversion without pressure)
+
+**Layout:** Clear, minimal, centered
+
+    --------------------------------------------------
+    [ Statement ]
+
+    if today feels like one of those days
+
+    [ CTA Button ]
+
+    say hi 🤍
+    --------------------------------------------------
+
+### Purpose:
+
+*   Action feels optional, not demanded
+*   Matches your poetic tone
+*   High conversion without sales language
+
+***
+
+## 🟦 SECTION 8: DISCLAIMER (Small, respectful)
+
+**Layout:** Smaller text, bottom of page
+
+    --------------------------------------------------
+    [ Small text ]
+
+    Dengar.me provides peer support only.  
+    This is not professional therapy or medical advice.
+
+    If you are in crisis, please reach out to:
+    Befrienders Malaysia: 03‑7627 2929
+    --------------------------------------------------
+
+### Purpose:
+
+*   Legal & ethical clarity
+*   Does not interrupt emotional journey
+*   Keeps trust intact
+
+***
+
+# 🧩 WIREFRAME DESIGN RULES (IMPORTANT)
+
+### Use:
+
+*   Lots of white / quiet space
+*   Short paragraphs
+*   Line breaks
+*   Lowercase text (matches brand voice)
+
+### Avoid:
+
+*   Pricing above the fold
+*   Loud buttons
+*   Long explanations
+*   Too many CTAs
+
+***
+
+# 🧠 USER FLOW (WHY THIS CONVERTS)
+
+    Safety → Recognition → Permission → Trust → Action
+
+Not:
+
+    Product → Features → Price → Buy
+
+***
+
+## ✅ NEXT STEPS (OPTIONAL, HIGH IMPACT)
+
+If you want, I can:
+
+*   Turn this into a **Carrd block-by-block build guide**
+*   Create a **mobile-first wireframe**
+*   Design a **1‑screen ultra‑minimal version** for link‑in‑bio traffic
+
+Just tell me 👍
