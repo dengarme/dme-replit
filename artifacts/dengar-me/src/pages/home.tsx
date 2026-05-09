@@ -1,5 +1,6 @@
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
+import SayHiModal from "@/components/SayHiModal";
 
 const FadeIn: React.FC<{ children: React.ReactNode; delay?: number }> = ({ children, delay = 0 }) => {
   const domRef = useRef<HTMLDivElement>(null);
@@ -30,10 +31,7 @@ const FadeIn: React.FC<{ children: React.ReactNode; delay?: number }> = ({ child
 };
 
 export default function Home() {
-  const handleSayHi = () => {
-    // In a real app, this would open a chat widget or redirect to a messaging platform
-    window.location.href = "mailto:hi@dengar.me";
-  };
+  const [modalOpen, setModalOpen] = useState(false);
 
   return (
     <div className="min-h-[100dvh] w-full flex flex-col items-center bg-background text-foreground overflow-x-hidden lowercase">
@@ -57,7 +55,7 @@ export default function Home() {
             
             <div className="space-y-6 pt-4">
               <Button 
-                onClick={handleSayHi}
+                onClick={() => setModalOpen(true)}
                 size="lg" 
                 className="rounded-full px-10 py-7 text-lg bg-primary hover:bg-primary/90 text-primary-foreground transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5"
                 data-testid="button-say-hi-hero"
@@ -164,7 +162,7 @@ export default function Home() {
             if today feels like one of those days
           </p>
           <Button 
-            onClick={handleSayHi}
+            onClick={() => setModalOpen(true)}
             size="lg" 
             className="rounded-full px-10 py-7 text-lg bg-primary hover:bg-primary/90 text-primary-foreground transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5"
             data-testid="button-say-hi-footer"
@@ -183,6 +181,8 @@ export default function Home() {
           </p>
         </div>
       </footer>
+
+      <SayHiModal open={modalOpen} onClose={() => setModalOpen(false)} />
 
     </div>
   );
