@@ -210,6 +210,42 @@ export default function Home() {
         </FadeIn>
       </section>
 
+      {/* SECTION 6b — FAQ */}
+      <section className="w-full max-w-2xl px-6 md:px-12 py-24 md:py-32">
+        <FadeIn>
+          <h2 className="text-3xl md:text-4xl font-serif mb-14 text-foreground/80" data-testid="text-faq-title">things people wonder about</h2>
+          <div className="space-y-10" data-testid="list-faq">
+            {[
+              {
+                q: "will i be judged?",
+                a: "no. that's the whole point. whoever you are, whatever you're carrying — you won't be met with advice you didn't ask for, or opinions about your choices.",
+              },
+              {
+                q: "is it really anonymous?",
+                a: "yes. you don't need to share your name, your face, or anything that identifies you. the listener doesn't either.",
+              },
+              {
+                q: "what if i don't know what to say?",
+                a: "that's okay. you can start with 'i don't know where to begin' — that's enough. we'll go from there together.",
+              },
+              {
+                q: "what if i need to cancel?",
+                a: "life happens. just let us know via telegram and we'll sort it out, no questions asked.",
+              },
+              {
+                q: "is this therapy?",
+                a: "no. dengar.me is peer support — a real human who listens, without clinical frameworks or diagnoses. if you need professional help, we'll gently point you in the right direction.",
+              },
+            ].map(({ q, a }, i) => (
+              <div key={i} className="border-b border-border/30 pb-10 last:border-0 last:pb-0" data-testid={`faq-item-${i}`}>
+                <p className="font-serif text-lg md:text-xl text-foreground/85 mb-3">{q}</p>
+                <p className="text-sm md:text-base text-foreground/55 font-light leading-relaxed">{a}</p>
+              </div>
+            ))}
+          </div>
+        </FadeIn>
+      </section>
+
       {/* SECTION 7 — SOFT CTA */}
       <section className="w-full max-w-4xl px-6 md:px-12 py-32 md:py-40 text-center flex flex-col items-center">
         <FadeIn>
