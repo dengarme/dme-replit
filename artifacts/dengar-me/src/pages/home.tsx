@@ -197,6 +197,56 @@ export default function Home() {
         </FadeIn>
       </section>
 
+      {/* SECTION 5d — BOT WALKTHROUGH */}
+      <section className="w-full max-w-3xl px-6 md:px-12 py-20 md:py-28">
+        <FadeIn>
+          <p className="text-xs uppercase tracking-widest text-foreground/35 font-light mb-10">inside telegram</p>
+          <div className="space-y-0">
+            {[
+              {
+                step: "01",
+                title: "the bot says hello",
+                detail: "it picks up your preferences from the form — session type, timing, your note — so you don't have to repeat yourself.",
+              },
+              {
+                step: "02",
+                title: "you complete payment",
+                detail: "rm25 via a secure link. no card details stored, no name required. just a telegram account.",
+              },
+              {
+                step: "03",
+                title: "your session is confirmed",
+                detail: "if you chose now, a listener connects shortly. if you scheduled, the bot locks in your slot and sends both of you a time.",
+              },
+              {
+                step: "04",
+                title: "reminders, handled",
+                detail: "the bot reminds you and the listener before your session. no admin, no back-and-forth.",
+              },
+              {
+                step: "05",
+                title: "you talk",
+                detail: "via telegram voice call or chat — whichever you chose. that's the whole thing.",
+              },
+            ].map(({ step, title, detail }, i, arr) => (
+              <div key={i} className="relative flex gap-6 md:gap-10">
+                {/* vertical connector line */}
+                <div className="flex flex-col items-center">
+                  <div className="w-px flex-1 bg-border/30" style={{ visibility: i === 0 ? "hidden" : "visible" }} />
+                  <div className="w-2 h-2 rounded-full bg-primary/50 shrink-0 my-1" />
+                  <div className="w-px flex-1 bg-border/30" style={{ visibility: i === arr.length - 1 ? "hidden" : "visible" }} />
+                </div>
+                <div className="pb-10 pt-0.5">
+                  <span className="text-[10px] uppercase tracking-widest text-foreground/30 font-light">{step}</span>
+                  <p className="font-serif text-lg md:text-xl text-foreground/85 mt-1 mb-2">{title}</p>
+                  <p className="text-sm md:text-base text-foreground/50 font-light leading-relaxed">{detail}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </FadeIn>
+      </section>
+
       {/* SECTION 6 — REASSURANCE */}
       <section className="w-full max-w-2xl px-6 md:px-12 py-24 md:py-32 text-center">
         <FadeIn>
