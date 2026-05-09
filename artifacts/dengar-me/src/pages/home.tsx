@@ -247,6 +247,29 @@ export default function Home() {
         </FadeIn>
       </section>
 
+      {/* SECTION 5e — ABOUT THE LISTENER */}
+      <section className="w-full max-w-2xl px-6 md:px-12 py-24 md:py-32">
+        <FadeIn>
+          <p className="text-xs uppercase tracking-widest text-foreground/35 font-light mb-8">who's listening</p>
+          <div className="space-y-6 text-foreground/65 font-light text-lg md:text-xl leading-relaxed">
+            <p>
+              on the other side is a real person —<br />
+              someone who chose to be here.
+            </p>
+            <p className="text-foreground/50">
+              not a chatbot. not a script.<br />
+              just someone who knows what it's like<br />
+              to need a space that doesn't exist yet.
+            </p>
+            <p className="text-foreground/50">
+              they won't remember your name.<br />
+              they won't share what you said.<br />
+              they'll just listen.
+            </p>
+          </div>
+        </FadeIn>
+      </section>
+
       {/* SECTION 6 — REASSURANCE */}
       <section className="w-full max-w-2xl px-6 md:px-12 py-24 md:py-32 text-center">
         <FadeIn>
