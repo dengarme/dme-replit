@@ -142,6 +142,61 @@ export default function Home() {
         </FadeIn>
       </section>
 
+      {/* SECTION 5b — SERVICES */}
+      <section className="w-full max-w-4xl px-6 md:px-12 py-24 md:py-32">
+        <FadeIn>
+          <h2 className="text-3xl md:text-4xl font-serif mb-16 text-foreground/80" data-testid="text-services-title">what we offer</h2>
+          <div className="grid md:grid-cols-3 gap-10 md:gap-12">
+            <div className="space-y-4" data-testid="card-service-1">
+              <div className="w-8 h-px bg-primary" />
+              <h3 className="font-serif text-xl text-foreground/90">emotional venting space</h3>
+              <p className="text-sm md:text-base text-foreground/55 font-light leading-relaxed">
+                express your feelings openly without fear of judgment — a healthy outlet for whatever you've been holding inside.
+              </p>
+            </div>
+            <div className="space-y-4" data-testid="card-service-2">
+              <div className="w-8 h-px bg-primary" />
+              <h3 className="font-serif text-xl text-foreground/90">safe space for expression</h3>
+              <p className="text-sm md:text-base text-foreground/55 font-light leading-relaxed">
+                a secure place designed for sharing your inner thoughts — anonymously, safely, at whatever pace feels right.
+              </p>
+            </div>
+            <div className="space-y-4" data-testid="card-service-3">
+              <div className="w-8 h-px bg-primary" />
+              <h3 className="font-serif text-xl text-foreground/90">judgment-free zone</h3>
+              <p className="text-sm md:text-base text-foreground/55 font-light leading-relaxed">
+                your experiences are heard and respected here — no criticism, no labels, no conditions.
+              </p>
+            </div>
+          </div>
+        </FadeIn>
+      </section>
+
+      {/* SECTION 5c — PRICING */}
+      <section className="w-full max-w-4xl px-6 md:px-12 py-20 md:py-28">
+        <FadeIn>
+          <div className="border border-border/40 rounded-2xl px-8 md:px-14 py-10 md:py-12 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+            <div className="space-y-2">
+              <p className="text-xs uppercase tracking-widest text-foreground/40 font-light">one simple price</p>
+              <div className="flex items-baseline gap-2">
+                <span className="font-serif text-5xl md:text-6xl text-foreground/90" data-testid="text-price">rm25</span>
+                <span className="text-foreground/45 font-light text-lg">/ 30 minutes</span>
+              </div>
+              <p className="text-sm text-foreground/45 font-light pt-1">chat or voice · no hidden fees · pay via telegram</p>
+            </div>
+            <div className="shrink-0">
+              <button
+                onClick={() => setModalOpen(true)}
+                className="rounded-full border border-primary/50 text-primary px-8 py-4 text-sm hover:bg-primary/10 transition-all duration-300"
+                data-testid="button-get-started-pricing"
+              >
+                get started
+              </button>
+            </div>
+          </div>
+        </FadeIn>
+      </section>
+
       {/* SECTION 6 — REASSURANCE */}
       <section className="w-full max-w-2xl px-6 md:px-12 py-24 md:py-32 text-center">
         <FadeIn>
